@@ -2,10 +2,9 @@
 
 **사용되는 리소스파일**
 
-layout: activity_login.xml<br>
-anim: anim_rotaion.xml : 비행기가 360도 회전하는 에니메이션<br>
-drawable: intro_logo , progressbar<br>
-color:color_427BD1<br>
+layout: activity_login.xml, <br>
+
+drawable: logig_bg , login_bt_back, btn_white_round, btn_ff7200<br>
 
 **자바파일**<br>
 Main.activity.Login.java<br>
@@ -25,3 +24,5 @@ Main.activity.OnFragmentReplaceListener - 프래그넌트를 이동할 경우 �
 **프레그먼트 1**
 
 java 파일 : school.fragment.LoginFragment
+layout 파일 : fragment_login
+사용자 정의 EditText사용 : ClearEditText
