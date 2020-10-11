@@ -23,6 +23,6 @@ Main.activity.OnFragmentReplaceListener - 프래그넌트를 이동할 경우 �
 
 **프레그먼트 1**
 
-java 파일 : school.fragment.LoginFragment
-layout 파일 : fragment_login
-사용자 정의 EditText사용 : ClearEditText
+java 파일 : school.fragment.LoginFragment<br>
+layout 파일 : fragment_login<br>
+사용자 정의 EditText사용 : ClearEditText<br>
