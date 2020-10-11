@@ -1,7 +1,6 @@
 **사용되는 리소스파일**
 
 layout: activity_intro.xml, row_intro(CustomPagerAdapter의 레이아웃 파일<br>
-anim: anim_rotaion.xml : 비행기가 360도 회전하는 에니메이션<br>
 drawable: step03_01, step03_02, step03_03, step02_04, dot_select, dot_normal<br>
 color:color_427BD1<br>
 
